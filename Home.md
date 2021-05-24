@@ -1,3 +1,30 @@
 Welcome to the MedFlowClinic wiki!
+## 1. new account creation, login, log out, and guest/demo log in
+* Users sign up, log in, log out. Flag as regular user or premium user
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (regular user can ask questions, premium user can ask/answer questions)
+* Logged in users are directed to their profile page which will allow them to ask a question, and display a collection of questions. Premium users will have two separate lists of asked/answered questions.
 
-Testing page
+## 2. Hosting on Heroku
+
+## 3. Ask questions
+* Logged in user can ask questions
+* Logged in user can edit/delete questions
+* All users can view a sampling of the most recent questions
+
+## 4. Search for questions
+* Users can use the search bar to find questions based on exact phrase matching
+
+## 5. Answer questions
+* Premium users can answer questions
+* All users can comment on answers
+
+## 6. Upvote/downvote
+* All users can upvote/downvote answers
+
+## 7. Bonus
+* Allowing the question asker to accept an answer
+* All users can up/down vote Premium users
+* Premium users can purchase gild to add flair to the answer
+* Premium users can accrue enough upvotes to get gild/reputation/milestones
+* Gild is reusable by those who receive it
