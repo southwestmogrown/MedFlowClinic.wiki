@@ -1,5 +1,5 @@
 Welcome to the MedFlowClinic wiki!
-## 1. new account creation, login, log out, and guest/demo log in
+## 1. New account creation, login, log out, and guest/demo log in
 * Users sign up, log in, log out. Flag as regular user or premium user
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (regular user can ask questions, premium user can ask/answer questions)
