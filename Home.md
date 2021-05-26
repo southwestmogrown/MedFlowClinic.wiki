@@ -12,15 +12,15 @@ Welcome to the MedFlowClinic wiki!
 * Logged in user can edit/delete questions
 * All users can view a sampling of the most recent questions
 
-## 4. Search for questions
-* Users can use the search bar to find questions based on exact phrase matching
-
-## 5. Answer questions
+## 4. Answer questions
 * Premium users can answer questions
 * All users can comment on answers
 
-## 6. Upvote/downvote
+## 5. Upvote/downvote
 * All users can upvote/downvote answers
+
+## 6. Search for questions
+* Users can use the search bar to find questions based on exact phrase matching
 
 ## 7. Bonus
 * Allowing the question asker to accept an answer
