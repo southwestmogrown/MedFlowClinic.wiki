@@ -15,9 +15,12 @@
 ## Login
 * As a registered and unauthorized user I want to be able to log in to the website via a log-in form.
 * When I am on the ```/login``` page:
+> * If I am not registered I would like to see a button that redirects me to the ```/signup``` page
 > * I would like to be able to enter my email and password on a clearly laid out form
 > * I would like the website to log me in upon successful completion of the login form 
 >> * So that I can seamlessly access the site's functionality
+* When I am logged in as a regular user, I would like to be directed to my profile page that has a list of my questions that I can either edit or delete as well as the given answers to my questions
+* When I am logged in as a professional user, I would like to be directed to my profile page that has a list of my questions that I can either edit or delete, my answers that I can either edit or delete and the given answers to questions that I have asked
 * When I try to enter the wrong password
 > * Then the top of the form will show a message "Invalid Login information. Please try again."
 * When I try to log in with an email that is not registered
@@ -34,6 +37,19 @@
 > * While on any page of the site:
 >> * I can log out of my account and be redirected to a page displaying recently asked questions
 >>> * So that I can easily log out to keep my information secure.
+
+## Ask questions
+* As an unauthorized user I cannot ask questions. 
+> * I can view a sampling of the most recent questions
+> * When I try to ask questions I will be directed to the ```/login``` page
+* As an authorized user, I would like to be able to ask questions
+> * With an "Ask Question" button that will redirect me to a ```/questions-ask``` page with a form that includes a title field, body text area, tags field, and a submit button.
+> * When I click the submit, I receive an alert asking if I'm sure I want to submit in the form of a yes or no question
+* As an authorized user, I would like to be able to edit my questions:
+> * When I click the edit button, I will be redirected to the question form with my question already populated
+* As an authorized user, I would like to be able to delete my questions:
+> * When I click the delete button, it will remove my question from the database
+
 
 
 
