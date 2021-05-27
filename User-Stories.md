@@ -50,7 +50,13 @@
 * As an authorized user, I would like to be able to delete my questions:
 > * When I click the delete button, it will remove my question from the database
 
+## Answer Questions 
 
+## Upvote/Downvote
+
+## Search for Questions 
+
+## Bonus 
 
 
 
