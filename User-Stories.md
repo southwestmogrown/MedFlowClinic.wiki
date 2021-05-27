@@ -64,7 +64,7 @@
 > * If I have an empty message after submitting my comment, I would like a pop-up or an error to indicate that I need to fill out the comment 
 > * I would like to add as many comments as I want
 * As an unauthorized User, I am unable to answer questions and make comments to the answers
-> * If I click on the "Submit Button" an error will pop up
+> * If I click on the "Submit Button" , I will be directed to the log in page
 * As an authorized regular user, I won't be able to answer questions
 > * If I click on the "Answer" button, an alert will pop up 
 
