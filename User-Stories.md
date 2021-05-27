@@ -47,7 +47,7 @@
 > * When I click the submit, I receive an alert asking if I'm sure I want to submit in the form of a yes or no question
 * As an authorized user, I would like to be able to edit my questions:
 > * When I click the edit button, I will be redirected to the question form with my question already populated
-* As an authorized user, I would like to be able to delete my questions:
+* As an authorized professional user, I would like to be able to delete my questions:
 > * When I click the delete button, it will remove my question from the database
 
 ## Answer Questions 
