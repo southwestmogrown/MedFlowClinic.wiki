@@ -53,7 +53,8 @@
 ## Answer Questions 
 * As an authorized professional user, I have the permission to answer any questions
 * As an authorized user, professional or regular, I would like to comment on answers to questions: 
-> * When I click the 'Add a Comment' button in the answer box, it will let me add a comment
+> * I would like a comment field with a "Add a comment" placeholder inside it with a "Submit Comment" button inside the answers box
+> * When I click the "Submit Comment" button, I would like my comment to appear  
 
 
 ## Upvote/Downvote
