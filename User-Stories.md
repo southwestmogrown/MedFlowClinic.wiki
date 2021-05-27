@@ -86,8 +86,15 @@
 >> * I will see a result of questions that contains the searched words or word in the order of most recently posted
 > * When I search for a question using words that are not contained in any of the questions in the database:
 >> * I will see a result that informs me that a question could not be found and a button that prompts me to ask my question
+
+
 ## Bonus 
 * As the user that asked a question, I want to be able to select an answer that helped me best
 > * When I select an answer it will appear as the first answer for the question and be highlighted
+* As any authorized professional user I can upvote downvote the other professional users
+* As a professional user I can add gild to a answer to add flair which gives it priority in the list of answers
+> * When I try to gild an answer I will be redirected to a page that lets you purchase gilds.
+* As a professional user I can earn gild with upvotes
+> * 1000 upvotes will be worth 1 free guild
 
 
