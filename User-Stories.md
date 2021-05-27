@@ -52,6 +52,7 @@
 * As an authorized professional user, I would like to be able to delete my questions:
 > * When I click the delete button, it will remove my question from the database
 
+### Answer Questions
 * As an authorized professional user, I have the permission to answer any questions
 > * I would like to answer questions in the "Your Answer" text area with a "Post Your Answer" button
 > * When I click the "Post Your Answer" button, I would like my answer to appear
