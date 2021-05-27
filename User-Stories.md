@@ -67,7 +67,11 @@
 
 
 ## Search for Questions 
-
+* As any user, I can search for questions in the search bar
+> * When I search for a question using a word or words that match any word or words in a question:
+>> * I will see a result of questions that contains the searched words or word in the order of most recently posted
+> * When I search for a question using words that are not contained in any of the questions in the database:
+>> * I will see a result that informs me that a question could not be found and a button that prompts me to ask my question
 ## Bonus 
 
 
