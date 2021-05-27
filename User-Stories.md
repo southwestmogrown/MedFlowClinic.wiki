@@ -7,7 +7,7 @@
 > * I would like website to log me in upon successful completion of the sign-up form
 >> * So that I can seamlessly access the site's functionality
 * When I enter invalid data on the sign-up form:
-> * I would like the website to infom me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+> * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 > * So that I can try again without needing to refill forms I entered valid data into. 
 * When my password field does not match confirm password field
 > * I would like the website to inform me that the passwords do not match and force me to refill both password and confirm password
@@ -51,6 +51,10 @@
 > * When I click the delete button, it will remove my question from the database
 
 ## Answer Questions 
+* As an authorized professional user, I have the permission to answer any questions
+* As an authorized user, professional or regular, I would like to comment on answers to questions: 
+> * When I click the 'Add a Comment' button in the answer box, it will let me add a comment
+
 
 ## Upvote/Downvote
 
