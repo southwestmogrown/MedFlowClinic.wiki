@@ -87,6 +87,7 @@
 > * When I search for a question using words that are not contained in any of the questions in the database:
 >> * I will see a result that informs me that a question could not be found and a button that prompts me to ask my question
 ## Bonus 
-
+* As the user that asked a question, I want to be able to select an answer that helped me best
+> * When I select an answer it will appear as the first answer for the question and be highlighted
 
 
