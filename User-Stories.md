@@ -52,9 +52,13 @@
 
 ## Answer Questions 
 * As an authorized professional user, I have the permission to answer any questions
+> * I would like to answer questions in the "Your Answer" text area with a "Post Your Answer" button
+> * When I click the "Post Your Answer" button, I would like my answer to appear
 * As an authorized user, professional or regular, I would like to comment on answers to questions: 
-> * I would like a comment field with a "Add a comment" placeholder inside it with a "Submit Comment" button inside the answers box
+> * I would like a comment field with a "Write your comment here" placeholder inside it with a "Submit Comment" button inside the answers box
 > * When I click the "Submit Comment" button, I would like my comment to appear  
+> * I would like to add as many comments as I want
+
 
 
 ## Upvote/Downvote
