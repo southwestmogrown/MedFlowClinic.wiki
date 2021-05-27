@@ -58,7 +58,13 @@
 
 
 ## Upvote/Downvote
-alskjalsfjalksfjlaskjf
+* As an authorized user, I can upvote or downvote any question that has been asked.
+> * When I click an upvote button I will see the vote total change by +1
+> * When I click the downvote button I will see the vote total change by -1
+* As an authorized professional user, I can upvote or downvote and question that has been asked.
+> * When I try to click the up or downvote button it will redirect me to the sign-up page.
+
+
 
 ## Search for Questions 
 
