@@ -54,6 +54,8 @@
 * As an authorized professional user, I have the permission to answer any questions
 > * I would like to answer questions in the "Your Answer" text area with a "Post Your Answer" button
 > * When I click the "Post Your Answer" button, I would like my answer to appear
+* As an authorized professional user, I can delete my answers
+> * When I click the "Delete" button, I will be able to remove my answer from the database
 * As an authorized user, professional or regular, I would like to comment on answers to questions: 
 > * I would like a comment field with a "Write your comment here" placeholder inside it with a "Submit Comment" button inside the answers box
 > * When I click the "Submit Comment" button, I would like my comment to appear  
