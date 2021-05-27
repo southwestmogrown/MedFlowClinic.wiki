@@ -52,7 +52,6 @@
 * As an authorized professional user, I would like to be able to delete my questions:
 > * When I click the delete button, it will remove my question from the database
 
-## Answer Questions 
 * As an authorized professional user, I have the permission to answer any questions
 > * I would like to answer questions in the "Your Answer" text area with a "Post Your Answer" button
 > * When I click the "Post Your Answer" button, I would like my answer to appear
@@ -61,7 +60,12 @@
 * As an authorized user, professional or regular, I would like to comment on answers to questions: 
 > * I would like a comment field with a "Write your comment here" placeholder inside it with a "Submit Comment" button inside the answers box
 > * When I click the "Submit Comment" button, I would like my comment to appear  
+> * If I have an empty message after submitting my comment, I would like a pop-up or an error to indicate that I need to fill out the comment 
 > * I would like to add as many comments as I want
+* As an unauthorized User, I am unable to answer questions and make comments to the answers. 
+> * If I click on the "Submit
+* As an authorized regular user, I won't be able to answer questions
+> * If I click on the "Answer" button, an alert will pop up 
 
 
 
