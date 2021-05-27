@@ -45,6 +45,8 @@
 * As an authorized user, I would like to be able to ask questions
 > * With an "Ask Question" button that will redirect me to a ```/questions-ask``` page with a form that includes a title field, body text area, tags field, and a submit button.
 > * When I click the submit, I receive an alert asking if I'm sure I want to submit in the form of a yes or no question
+> * When I submit the question, my name would appear next to the question
+>> * So that users will know who asked the question
 * As an authorized user, I would like to be able to edit my questions:
 > * When I click the edit button, I will be redirected to the question form with my question already populated
 * As an authorized professional user, I would like to be able to delete my questions:
