@@ -27,4 +27,4 @@ Welcome to the MedFlowClinic wiki!
 * All users can up/down vote Professional users
 * Professional users can purchase gild to add flair to the answer
 * Professional users can accrue enough upvotes to get gild/reputation/milestones
-* Gild is reusable by those who receive it
+
