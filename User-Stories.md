@@ -67,6 +67,7 @@
 * As an authorized professional or regular user, I can upvote or downvote any question that has been asked.
 > * When I click an upvote button I will see the vote total change by +1
 > * When I click the downvote button I will see the vote total change by -1
+> * Whichever button I click will be visually indicated.
 * As an unauthorized user, I can't upvote or downvote questions.
 > * When I try to click the up or downvote button it will redirect me to the sign-up page.
 
