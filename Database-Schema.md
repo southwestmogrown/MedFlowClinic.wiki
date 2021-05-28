@@ -13,7 +13,7 @@
 
 * index on `email, unique: true`
 
-## `fauxtweets`
+## `questions`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -25,7 +25,7 @@
 
 * `userId` references `users` table
 
-## `fauxcomments`
+## `answers`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -39,7 +39,7 @@
 * `userId` references `users` table
 * `fauxCommentId` references `fauxcomments` table
 
-## `fauxlikes`
+## `commments`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
