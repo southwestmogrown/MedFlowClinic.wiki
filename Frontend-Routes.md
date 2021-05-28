@@ -21,6 +21,7 @@ This page displays a signup form.
 
 ## Frontpage
 This page will have a navbar that always displays an "Ask Question" button.
+
 If the user is not logged in, the page will show the 5 most recent questions asked. There will be a navigation bar that displays the "Log in" and "Sign Up" buttons. 
 
 If a regular user is logged in, the page will display their 5 most recently asked questions. The vote score of each question will be displayed. Displays the user name and "Ask Question" button.
