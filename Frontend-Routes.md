@@ -36,7 +36,7 @@ This page displays a question along with its associated answers. If the logged i
 * ```GET /questions/:id```
 * ```GET /answers/:questionId```
 * ```POST /questions/:id/votecount```
-* ```POST /questions/:id/answers
+* ```POST /questions/:id/answers```
 
 ## ```/questions```
 This page displays a form where a logged in user can ask a question.
