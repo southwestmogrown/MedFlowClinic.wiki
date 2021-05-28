@@ -8,6 +8,7 @@
 | username    | string    | not null,                 |
 | email       | string    | not null, unique          |
 | hashedPassword | string | not null                  |
+| professionalUser | boolean | not null                  |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
@@ -16,7 +17,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| content     | string    | not null              |
+| question     | string    | not null              |
+| voteCount | integer | not null                  |
 | userId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
@@ -28,26 +30,24 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
+| answer       | string    | not null              |
+| voteCount | integer | not null                  |
 | userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
+| questionId | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
+* `questionId` references `questions` table
 
 ## `commments`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
+| comment | string | not null                  |
 | userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
+| answerId   | integer   | indexed, foreign key           |
 
 * `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
-* Unique index on `[userId, fauxTweetId]`
-* Unique index on `[userId, fauxCommentId]`
+* `answerId` references `answers` table
