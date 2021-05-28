@@ -5,8 +5,8 @@
 ## Log in page
 This page displays a login form
 
-* GET ```/login```
-* POST ```/login```
+* ```GET /login```
+* ```POST /login```
 
 ## ```/signup```
 ## Sign-up page
