@@ -31,16 +31,15 @@ This page will always display an "Ask Question" button.
 * ```POST /questions```
 
 ## ```/questions/:id```
-This page displays a question along with its associated answers. If the user is professional, the page will display an answer form. 
+This page displays a question along with its associated answers. If the logged in user is a professional, the page will allow the user to answer with an answer form. The question and answers can be upvoted or downvoted if the user is a professional.
 
 * ```GET /questions/:id```
 * ```GET /answers/:questionId```
 * ```POST /questions/:id/votecount```
 * ```POST /questions/:id/answers
 
-
 ## ```/questions```
-This page displays a form where a user can ask a question.
+This page displays a form where a logged in user can ask a question.
 
 * ```GET /questions```
 * ```POST /questions```
