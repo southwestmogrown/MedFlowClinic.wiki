@@ -31,10 +31,21 @@ This page will always display an "Ask Question" button.
 * ```POST /questions```
 
 ## ```/questions/:id```
+This page displays a question along with its associated answers. If the user is professional, the page will display an answer form. 
 
 * ```GET /questions/:id```
+* ```GET /answers/:questionId```
 * ```POST /questions/:id/votecount```
+* ```POST /questions/:id/answers
 
-## ```/answers/:id```
+
+## ```/questions```
+This page displays a form where a user can ask a question.
+
+* ```GET /questions```
+* ```POST /questions```
+
+
+
 
 
