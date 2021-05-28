@@ -36,7 +36,6 @@ If a professional user is logged in, the page will display their 5 most recently
 This page displays a question along with its associated answers. If the logged in user is a professional, the page will allow the user to answer with an answer form. The question and answers can be upvoted or downvoted if the user is a professional. 
 
 * ```GET /questions/:id```
-* ```GET /answers/:questionId```
 * ```POST /questions/:id/votecount```
 * ```POST /questions/:id/answers```
 
