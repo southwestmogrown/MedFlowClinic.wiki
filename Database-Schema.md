@@ -11,8 +11,6 @@
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
-* index on `email, unique: true`
-
 ## `questions`
 
 | column name | data type | details               |
