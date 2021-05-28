@@ -4,11 +4,13 @@ This web app uses the following API routes to dynamically update the page to cre
 ##Comments
 * A logged-in user may delete or edit one of their own comments, removing it from the list of visible questions without causing a refresh/redirect.
 
-** ```DELETE /medflowclinic/comments/:id```
-** ```PUT /medflowclinic/comments/:id```
+** ```DELETE /comments/:id```
+** ```PUT /comments/:id```
 
 ##Upvotes/Downvotes
 * A logged-in user may click the upvote or downvote button and it will highlight the button being clicked and update the counter without refreshing the page. Users can only upvote or downvote once, or nullify their vote.
 
-** ```POST /medflowclinic/questions/:id/votecount```
-** ```POST /medflowclinic/answers/:id/votecount```
+** ```POST /questions/:id/votecount```
+** ```POST /answers/:id/votecount```
+** ```PUT /questions/:id/votecount```
+** ```PUT /answers/:id/votecount```
